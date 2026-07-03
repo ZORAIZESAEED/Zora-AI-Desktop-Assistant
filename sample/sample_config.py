@@ -1,0 +1,12 @@
+ASSISTANT_NAME = "Zora"
+CREATOR_NAME = "Zoraize Saeed"
+
+OLLAMA_URL = "http://localhost:11434/api/generate"
+OLLAMA_MODEL = "qwen2.5:1.5b"
+
+VOICE_REPLY_ENABLED = True
+VOICE_INPUT_MODE = True
+WAKE_WORD_ENABLED = True
+
+
+DANGEROUS_ACTION_PIN = "0000"
